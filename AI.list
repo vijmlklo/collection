@@ -1,3 +1,4 @@
+payload:
 # OpenAI / ChatGPT
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,openai.com
